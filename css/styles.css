@@ -327,6 +327,8 @@ a { color: inherit; }
 
 .plate img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 4535 / 5669;
   border: 1px solid var(--hairline);
   background: var(--paper-alt);
 }
